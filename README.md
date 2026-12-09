@@ -52,6 +52,12 @@
 
 ## 🚀 快速开始
 
+### 在线试用（免本地配置）
+
+不想先在本地配置 Python 依赖与系统字体时，可以直接[在线上传招标文件试用标书智能生成专家](https://socialistic.ai/zh/skill/biaoshu-writer-pro-53ebbe?utm_source=github&utm_medium=readme&utm_campaign=20261208-gov-doc-application-prep&utm_content=hyperlink)，生成的文件可在会话工作区下载复用（产出草稿仍需结合实际招标文件人工复核）：
+
+[![在 Socialistic 上试用 标书智能生成专家](https://socialistic.ai/api/embed/biaoshu-writer-pro-53ebbe?lang=zh)](https://socialistic.ai/zh/skill/biaoshu-writer-pro-53ebbe?utm_source=github&utm_medium=readme&utm_campaign=20261208-gov-doc-application-prep&utm_content=badge)
+
 ### 环境要求
 
 - Python 3.8+
@@ -61,8 +67,8 @@
 
 ```bash
 # 克隆项目
-git clone https://github.com/your-username/bid-writer-pro.git
-cd bid-writer-pro
+git clone https://github.com/Get00/BiaoShu-SKILL.git
+cd BiaoShu-SKILL/BiaoShu-writer-pro
 
 # 安装依赖
 pip install -r requirements.txt
